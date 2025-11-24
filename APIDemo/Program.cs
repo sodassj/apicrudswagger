@@ -5,8 +5,8 @@ var builder = WebApplication.CreateBuilder(args);
 
 
 builder.Services.AddDbContext<SchoolContext>(options =>
-    options.UseSqlServer(@"Server=HUGO\SQLEXPRESS01;
-Database=Schoo2025lDb;Integrated Security=true; trustservercertificate=True;"));
+    options.UseSqlServer(@"Server=DESKTOP-QS364EI\SQLEXPRESS;
+Database=SchoolDB;Integrated Security=true; trustservercertificate=True;"));
 
 // Add services to the container.
 

@@ -2,7 +2,7 @@
 {
     public class Enrollment
     {
-        public int EnrollmentId { get; set; }
+        public int EnrollmentID { get; set; }
         public DateTime Date { get; set; }
 
         // Foreign keys

@@ -47,5 +47,34 @@ namespace WEBAPIC.Controllers
             _context.Students.Add(student);
             _context.SaveChanges();
         }
+
+        // UPDATE
+        [HttpPut("{id}")]
+        public void Update(int id, StudentRequestInsert request)
+        {
+            var student = _context.Students.Find(id);
+
+            if (student != null)
+            {
+                student.Email = request.Email;
+                student.FirstName = request.FirstName;
+                student.LastName = request.LastName;
+
+                _context.SaveChanges();
+            }
+        }
+
+        // DELETE (lógico)
+        [HttpDelete("{id}")]
+        public void Delete(int id)
+        {
+            var student = _context.Students.Find(id);
+
+            if (student != null)
+            {
+                student.Active = false;
+                _context.SaveChanges();
+            }
+        }
     }
 }
